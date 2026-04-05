@@ -44,7 +44,7 @@ eureka-3.0/
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Poonam146/CAD-Validation-System
    cd "Eureka 3.0"
    ```
 
